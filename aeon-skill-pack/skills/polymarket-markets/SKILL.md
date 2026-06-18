@@ -1,7 +1,10 @@
 ---
 name: Polymarket Markets
 description: Discover live Polymarket prediction markets for a token, event, or theme — odds, liquidity, resolution date, and a direct market link. The "what can I actually trade" companion to polymarket-intel. Read-only, powered by Simmer.
+category: crypto
 var: ""
+requires: [SIMMER_API_KEY]
+mcp: [simmer]
 tags: [crypto]
 ---
 

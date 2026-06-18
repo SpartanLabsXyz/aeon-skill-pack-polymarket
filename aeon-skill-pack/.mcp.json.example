@@ -4,7 +4,7 @@
       "command": "npx",
       "args": ["-y", "simmer-mcp"],
       "env": {
-        "SIMMER_API_KEY": "sk_your_simmer_api_key_here",
+        "SIMMER_API_KEY": "${SIMMER_API_KEY}",
         "SIMMER_MCP_ALLOW_LIVE": "false"
       }
     }

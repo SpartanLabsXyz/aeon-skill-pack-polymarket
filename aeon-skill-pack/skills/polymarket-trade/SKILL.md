@@ -1,8 +1,10 @@
 ---
 name: Polymarket Trade
 description: Place a position on a Polymarket market through Simmer. SIMULATES by default (nothing moves); real orders are opt-in and require an activated Simmer trading wallet within a bounded-spend mandate. Powered by Simmer.
+category: crypto
 var: ""
-requires: [SIMMER_MCP_ALLOW_LIVE?]
+requires: [SIMMER_API_KEY, SIMMER_MCP_ALLOW_LIVE?]
+mcp: [simmer]
 tags: [crypto]
 ---
 

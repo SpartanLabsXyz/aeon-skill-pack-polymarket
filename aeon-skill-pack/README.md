@@ -54,7 +54,7 @@ Skills land in `skills/` disabled. Flip `enabled: true` in `aeon.yml` for the on
 
 ## Wire the Simmer MCP (required)
 
-The skills call **Simmer MCP tools** (`simmer_get_markets`, `simmer_get_market_context`, `simmer_trade`, …). Wire the MCP into your agent — it runs locally via `npx`, no install needed:
+`install-skill-pack` copies the skills but does **not** wire the MCP — that's a one-time operator step. The skills call **Simmer MCP tools** (`simmer_get_markets`, `simmer_get_market_context`, `simmer_trade`, …), which run locally via `npx` (no install needed). Copy [`.mcp.json.example`](./.mcp.json.example) to `.mcp.json` at your Aeon repo root:
 
 ```jsonc
 {
@@ -63,7 +63,7 @@ The skills call **Simmer MCP tools** (`simmer_get_markets`, `simmer_get_market_c
       "command": "npx",
       "args": ["-y", "simmer-mcp"],
       "env": {
-        "SIMMER_API_KEY": "sk_your_simmer_api_key_here",
+        "SIMMER_API_KEY": "${SIMMER_API_KEY}",
         "SIMMER_MCP_ALLOW_LIVE": "false"
       }
     }
@@ -71,8 +71,8 @@ The skills call **Simmer MCP tools** (`simmer_get_markets`, `simmer_get_market_c
 }
 ```
 
-- **`SIMMER_API_KEY`** — register an agent at [simmer.markets/start](https://simmer.markets/start) to get one (or use the `simmer-mcp-setup` skill for a one-shot bootstrap).
-- **`SIMMER_MCP_ALLOW_LIVE`** — leave `false` to keep everything paper. Set `true` only when you want `polymarket-trade` to place real orders (and only with an activated, funded wallet).
+- **`SIMMER_API_KEY`** — register an agent at [simmer.markets/start](https://simmer.markets/start) to get one (or use the `simmer-mcp-setup` skill for a one-shot bootstrap). **Don't paste the key into `.mcp.json`** — leave the `${SIMMER_API_KEY}` placeholder and set it as a secret so it stays out of git: `gh secret set SIMMER_API_KEY` (or via the Aeon dashboard → Settings). Aeon's runner resolves `${...}` from your repo secrets at run time. Heads-up: any unresolved `${VAR}` in `.mcp.json` makes Aeon skip the **whole** MCP for that run, so only the genuinely-required key uses the placeholder form.
+- **`SIMMER_MCP_ALLOW_LIVE`** — kept as a literal `false` (not a `${...}` secret, so it never blocks the MCP). Leave it `false` for paper; set `true` only when you want `polymarket-trade` to place real orders, and only with an activated, funded wallet.
 
 ## Safety
 

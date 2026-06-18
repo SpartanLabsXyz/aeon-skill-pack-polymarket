@@ -1,7 +1,10 @@
 ---
 name: Polymarket Intel
 description: Signal read on Polymarket — for a token, event, or theme, surface the live markets with the strongest read: odds, 24h volume, recent moves, and market context. The "where's the edge" companion to polymarket-markets. Read-only, powered by Simmer.
+category: crypto
 var: ""
+requires: [SIMMER_API_KEY]
+mcp: [simmer]
 tags: [crypto]
 ---
 
