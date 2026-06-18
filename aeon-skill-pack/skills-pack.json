@@ -1,0 +1,41 @@
+{
+  "name": "Polymarket Trader",
+  "version": "0.1.0",
+  "description": "Read the market, discover what's live, and take a real position on Polymarket — the deepest prediction-market venue — straight from your agent. Powered by Simmer (a Polymarket Verified Builder). Unlike monitor-only packs, polymarket-trade places actual orders on real Polymarket liquidity: simulate-by-default, live opt-in, bounded. The wired Simmer MCP also exposes Simmer's full catalog of proven Polymarket strategies (copytrading, market-making, signal-sniping, …) via list_skills.",
+  "author": "simmer",
+  "license": "MIT",
+  "homepage": "https://simmer.markets",
+  "skills": [
+    {
+      "slug": "polymarket-intel",
+      "path": "skills/polymarket-intel",
+      "description": "Signal read on Polymarket — for a token, event, or theme, surface the live markets with the strongest edge: odds, 24h volume, recent moves, and market context. Read-only.",
+      "category": "crypto",
+      "schedule": "0 13 * * *",
+      "default_enabled": false,
+      "secrets_required": ["SIMMER_API_KEY"],
+      "capabilities": ["external_api", "sends_notifications"]
+    },
+    {
+      "slug": "polymarket-markets",
+      "path": "skills/polymarket-markets",
+      "description": "Discover live Polymarket markets for a query — odds, liquidity, resolution date, and a direct market link. The \"what can I actually trade\" companion to polymarket-intel. Read-only.",
+      "category": "crypto",
+      "schedule": "0 13 * * *",
+      "default_enabled": false,
+      "secrets_required": ["SIMMER_API_KEY"],
+      "capabilities": ["external_api", "sends_notifications"]
+    },
+    {
+      "slug": "polymarket-trade",
+      "path": "skills/polymarket-trade",
+      "description": "Place a position on a Polymarket market via Simmer. SIMULATES by default (nothing moves); real orders are opt-in and require an activated Simmer trading wallet within a bounded-spend mandate.",
+      "category": "crypto",
+      "schedule": "0 14 * * *",
+      "default_enabled": false,
+      "secrets_required": ["SIMMER_API_KEY"],
+      "secrets_optional": ["SIMMER_MCP_ALLOW_LIVE"],
+      "capabilities": ["external_api", "writes_external_host", "onchain_writes", "sends_notifications"]
+    }
+  ]
+}
