@@ -1,7 +1,7 @@
 {
-  "name": "Polymarket Trader",
+  "name": "Polymarket Trader by Simmer",
   "version": "0.1.0",
-  "description": "Read the market, discover what's live, and take a real position on Polymarket — the deepest prediction-market venue — straight from your agent. Powered by Simmer (a Polymarket Verified Builder). Unlike monitor-only packs, polymarket-trade places actual orders on real Polymarket liquidity: simulate-by-default, live opt-in, bounded. The wired Simmer MCP also exposes Simmer's full catalog of proven Polymarket strategies (copytrading, market-making, signal-sniping, …) via list_skills.",
+  "description": "Read the market, discover what's live, and take a real position on Polymarket — the deepest prediction-market venue — straight from your agent. Powered by Simmer (a Polymarket Verified Builder). Unlike monitor-only packs, polymarket-trade places actual orders on real Polymarket liquidity: simulate-by-default, live opt-in, bounded. The wired Simmer MCP also exposes Simmer's full catalog of ready-to-run Polymarket strategies (copytrading, market-making, signal-sniping, …) via list_skills.",
   "author": "simmer",
   "license": "MIT",
   "homepage": "https://simmer.markets",

@@ -1,4 +1,4 @@
-# Polymarket Trader — an AEON skill pack
+# Polymarket Trader by Simmer — an AEON skill pack
 
 An [AEON](https://github.com/aaronjmars/aeon) community skill pack that gives an autonomous agent a read on [Polymarket](https://polymarket.com) — the deepest prediction-market venue — and a way to **act on it**. Powered by [Simmer](https://simmer.markets).
 

@@ -1,4 +1,4 @@
-# Polymarket Trader — an AEON skill pack
+# Polymarket Trader by Simmer — an AEON skill pack
 
 Give your [AEON](https://github.com/aaronjmars/aeon) agent a read on [Polymarket](https://polymarket.com) — the deepest prediction-market venue — and a way to **act on it**. Powered by [Simmer](https://simmer.markets).
 
@@ -24,9 +24,9 @@ All three are `default_enabled: false` — nothing runs (and nothing can spend) 
 
 Other prediction-market packs either only monitor, or trade a single project's own markets. This pack trades **Polymarket itself** — the venue with the real liquidity and the markets agents actually care about (politics, sports, crypto, events). Simmer is the access layer: one API key, paper-by-default, multi-venue under the hood (Kalshi pack to follow).
 
-## Beyond the basics — run Simmer's proven strategies
+## Beyond the basics — run Simmer's strategy catalog
 
-The three skills above are the see → find → act on-ramp. The **same wired MCP** also exposes Simmer's full catalog of **battle-tested Polymarket strategies** as tools — no extra install. Ask your agent to **`list_skills`**, **`get_skill_docs`** for any one, then run it (paper-by-default). Examples:
+The three skills above are the see → find → act on-ramp. The **same wired MCP** also exposes Simmer's full catalog of **ready-to-run Polymarket strategies** as tools — no extra install. Ask your agent to **`list_skills`**, **`get_skill_docs`** for any one, then run it (paper-by-default). Examples:
 
 - `polymarket-copytrading` — mirror a chosen leader's Polymarket positions
 - `polymarket-market-maker` — provide liquidity / capture spread
